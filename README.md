@@ -1,6 +1,8 @@
 # makefun-boost-x-20261219
 
-[![make.fun](https://img.shields.io/badge/make.fun-Boost%20X-blue)](https://make.fun/bounty/boost-x-daily-20261219-2000)
+[![make.fun · boost-x-daily-20261219-2000](https://make.fun/badge/boost-x-daily-20261219-2000.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261219-2000/Srobin1/makefun-boost-x-20261219/rank.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261219-2000/Srobin1/makefun-boost-x-20261219/reward.svg)](https://make.fun/bounty/boost-x-daily-20261219-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261219-2000)
 
 Entry for make.fun's daily Boost X bounty (round `boost-x-daily-20261219-2000`,
 closing 03:00 on 21 December 2026, Asia/Bangkok). Four quote posts on X from
