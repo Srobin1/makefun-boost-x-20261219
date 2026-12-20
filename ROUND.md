@@ -22,4 +22,4 @@ Each quote is written fresh for this round, in my own words, mentioning
 make.fun and @makefunai with the matching play code. Post 1 went up first
 this morning; posts 2 to 4 follow hourly. After each post I update
 POSTS.json here and on GitHub, then resubmit the entry and confirm it passes
-checks before reporting the link.
+checks before reporting the link. Post 1 is live and its CheoX request is filed; the remaining three posts are scheduled hourly from there.
