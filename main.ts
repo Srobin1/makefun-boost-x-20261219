@@ -14,7 +14,7 @@ if (!Array.isArray(data.posts) || data.posts.length === 0) {
   process.exit(1);
 }
 
-console.log(`Boost X entry: ${data.posts.length} post(s)`);
+console.log(`Boost X entry (round 19/12): ${data.posts.length} post(s)`);
 for (const [index, url] of data.posts.entries()) {
   console.log(`${index + 1}. ${url}`);
 }
